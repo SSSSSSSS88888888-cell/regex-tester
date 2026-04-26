@@ -1,0 +1,9 @@
+{
+  "name": "regex-tester",
+  "version": "1.0.0",
+  "description": "パターンとテストテキストでマッチ箇所をリアルタイム強調。よく使うパターン辞書付き。",
+  "scripts": {
+    "dev": "npx serve public",
+    "start": "npx serve public"
+  }
+}
